@@ -1,1818 +1,148 @@
 proxies:
-- name: 001_vless_cdn-eu2.xecox.com_2053_e56e03bd39
+- name: 001_vless_155.212.190.83_443_cf46b133f1
   type: vless
-  server: cdn-eu2.xecox.com
-  port: 2053
-  uuid: caae1933-40df-4835-914b-28548e98e320
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cdn-ams1.xecox.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
-    short-id: 6e73f574962fd13b
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /cdn-edge
-    mode: auto
-- name: 002_-_-_-_1b880f7846
-  type: vless
-  server: ripple.676767676767.ru
+  server: 155.212.190.83
   port: 443
-  uuid: 923b489e-4d62-0004-94ce-7a760c6d1110
+  uuid: IMBAVPN_ebe820b6_1_1
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
-  servername: ripple.676767676767.ru
+  servername: amd.com
   client-fingerprint: chrome
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: nlLpoTaFMvXyIsLmrE8TWH2m4d-IcZlKeqonNlK4AHU
+    public-key: bdfd_LB5pYNEg8uYGOikTbAiGnRcvdla0EG5jr99gR0
+    short-id: '02'
+    spider-x: /TRwCijNnVTcT8OH
     support-x25519mlkem768: true
-  xhttp-opts:
-    path: /assets/v3/ripple
-    host: ripple.676767676767.ru
-    mode: auto
-- name: 003_vless_217.60.56.76_8443_be85a4664f
+- name: 002_AetrisVPN_83eafd9756
   type: vless
-  server: 217.60.56.76
+  server: 95.129.234.108
   port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  uuid: 41e8129a-1ed0-4902-ab2f-0c3f81419456
+  udp: true
+  network: xhttp
+  tls: true
+  servername: linden-crest.cdn.cachefleet.com
+  client-fingerprint: firefox
+  xhttp-opts:
+    path: /ccxf5snr06b8xxb6
+    host: fafeqdhlett2p5la6d.cdn.cachefleet.com
+    mode: auto
+- name: 003_TR_29_VLESS_490ms_bb0011e1f4
+  type: vless
+  server: 691fd6t.de15.hopnode.icu
+  port: 443
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
   udp: true
   network: tcp
   tls: true
-  servername: maps.larchstatic.com
+  servername: 691fd6t.de15.hopnode.icu
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: Z7M--MGYTA0aCYFr7hLafPyDxpNCagrCUh5Ra6ywHCI
-    short-id: 3fe053968bc3e763
+    public-key: C7PupVjB7qRNSoIsmmb4W0WC68_bATFNynrPBbWtBks
+    short-id: 03aa1508a969c267
     support-x25519mlkem768: true
-- name: 004_vless_45.93.32.107_443_5fe147c5f1
+- name: 004_-_bad93436a5
   type: vless
-  server: 45.93.32.107
-  port: 443
-  uuid: b59f2a1e-e9a0-4faf-b04f-196a3ddabff3
-  udp: true
-  network: grpc
-  tls: true
-  servername: cdn.shopify.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: BdP6J16lFLZtQKwujGOU-EF0sDsKPxM6GREJTxo3mlE
-    short-id: e4
-    spider-x: /
-    support-x25519mlkem768: true
-  grpc-opts:
-    multi-mode: true
-- name: 005_-_44a294e87b
-  type: vless
-  server: 141.98.190.154
-  port: 8232
-  uuid: b3abcc53-d116-43f2-99a8-0f1fe342223b
+  server: 89.223.6.106
+  port: 24446
+  uuid: e2ea4e27-3497-4174-a085-734d6473f2f2
   udp: true
   network: tcp
   tls: true
-  servername: made.roamnotes.site
+  servername: storage.yandexcloud.net
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: IE73vL1-Vu0XledeZafUm2vO34wfz3YKbrLKb-dBUho
-    short-id: 053278d11d4d9ae5
+    public-key: 5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo
+    short-id: 026cb5f83f28c41b
     support-x25519mlkem768: true
-- name: 006_-_603d187e45
+- name: 005_vless_165.231.99.131_443_7af3e5cb15
   type: vless
-  server: 85.155.243.124
-  port: 2053
-  uuid: caae1933-40df-4835-914b-28548e98e320
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cdn-ams1.xecox.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
-    short-id: 6e73f574962fd13b
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /cdn-edge
-    host: cdn-eu2.xecox.com
-    mode: auto
-- name: 007_vless_31.57.211.76_8443_e4f1b85b3c
-  type: vless
-  server: 31.57.211.76
-  port: 8443
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  udp: true
-  network: tcp
-  tls: true
-  servername: thumbs.larchstatic.com
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
-    short-id: 441f606393768ae4
-    support-x25519mlkem768: true
-- name: 008_vless_8421f8x.ee3.hopnode.icu_443_e74f02eda4
-  type: vless
-  server: 8421f8x.ee3.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 8421f8x.ee3.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 9l4exsUYa3lPJExkcVI7LtnkoT5prO6i7rtooEDqvCk
-    short-id: db92fc46b536cebb
-    spider-x: /
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /bf634255adff
-    mode: auto
-- name: 009_AetrisVPN_48c1434f1c
-  type: vless
-  server: 803a1cx.nl17.safetunn.shop
-  port: 443
-  uuid: 7789434d-eaf7-46f6-9105-0875980204b6
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 803a1cx.nl17.safetunn.shop
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: kWaTJOPr6YucfxFzgVn-UTnEFJJcGU-k9kFRB39If3w
-    short-id: 1f66aab3884e6035
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /8a4431965628
-    mode: auto
-- name: 010_._._BL_3c8d61c58e
-  type: vless
-  server: 74bd2fx.se5.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 74bd2fx.se5.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: oiey7eCpp5k4UB5uW4oPhT48SCmi2Fe615DDYrxe1DQ
-    short-id: 8c2e0bea91576b8a
-    spider-x: /
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /4976cd8bf3f6
-    mode: auto
-- name: 011_Sweden_lvsj_BL_c276ba855c
-  type: vless
-  server: f3bca5t.se5.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: tcp
-  tls: true
-  servername: f3bca5t.se5.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: -3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo
-    short-id: 7a1d77c38b46e553
-    support-x25519mlkem768: true
-- name: 012_vless_984dfbt.ee3.hopnode.icu_443_e6c208a565
-  type: vless
-  server: 984dfbt.ee3.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: tcp
-  tls: true
-  servername: 984dfbt.ee3.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: jhZDLhoPCz_XIvaONrfL9MpqRNbRfhHUKzaW3fKk5W4
-    short-id: 1d09b10dadc05748
-    support-x25519mlkem768: true
-- name: 013_-_-_fa8643908f
-  type: vless
-  server: ger10.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  network: tcp
-  tls: true
-  servername: ger10.starmy.store
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
-    short-id: 7a0120ca0e48b68d
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 014_vless_fr3.starmy.store_443_5c8b583522
-  type: vless
-  server: fr3.starmy.store
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  network: tcp
-  tls: true
-  servername: fr3.starmy.store
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7KmX7ziCeEfp7FL1KrkPToi8LCI3HdVMq3C30_BZdj0
-    short-id: ee91aef543760cea
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 015_vless_0ae841g.ee3.hopnode.icu_443_610b8d270f
-  type: vless
-  server: 0ae841g.ee3.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: grpc
-  tls: true
-  servername: 0ae841g.ee3.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk
-    short-id: 387cae96238a0ff2
-    spider-x: /
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: c202f45df63d
-- name: 016_-_-_6bfe92cf5e
-  type: vless
-  server: 178.250.158.91
-  port: 444
-  uuid: 835854ab-6aa9-4f7e-8ac9-22ce704b7022
-  udp: true
-  network: xhttp
-  tls: true
-  servername: maps.yandex.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M
-    short-id: a1b2c3d4
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /grpc
-    mode: auto
-- name: 017_AetrisVPN_3e68443175
-  type: vless
-  server: 3e043ex.de40.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 3e043ex.de40.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: AXF-YfXHyRy5p3z4clpjUsdaQFDj2WgPfR4DwhT9BSk
-    short-id: 8c69d2534718cd95
-    spider-x: /
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /9af41b71538f
-    mode: auto
-- name: 018_GB_35_VLESS_1126ms_991f104df7
-  type: vless
-  server: vpn-4b16.al1.wcloud.pw
-  port: 443
-  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
-  udp: true
-  network: tcp
-  tls: true
-  servername: vpn-4b16.al1.wcloud.pw
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0
-    short-id: dcbb245cace3e01e
-    support-x25519mlkem768: true
-- name: 019_AetrisVPN_9503078533
-  type: vless
-  server: a7dc6bg.pl7.nodegate.club
+  server: 165.231.99.131
   port: 443
   uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   udp: true
   network: tcp
   tls: true
-  servername: a7dc6bg.pl7.nodegate.club
+  servername: 648bddt.fi6.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: rI00yc9GPRRtLLpiG1ni1Cx1_AM-UruH0Mp6zKm8ZTY
+    short-id: 2ded94f2e874a146
+    support-x25519mlkem768: true
+- name: 006_-_21fea04ee2
+  type: vless
+  server: 164.5.225.105
+  port: 443
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  udp: true
+  network: tcp
+  tls: true
+  servername: 03e488t.es10.nodegate.club
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: F-QRCTOgAul242ISSobCpwO8G6JGN0qeIdJdv60HIRo
+    short-id: bd35558b17a4930b
+    support-x25519mlkem768: true
+- name: 007_vless_a7dc6bg.pl2.safetunn.shop_443_0ac562796b
+  type: vless
+  server: a7dc6bg.pl2.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: a7dc6bg.pl2.safetunn.shop
   client-fingerprint: chrome
   reality-opts:
     public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
     short-id: 2e09998233273745
-    spider-x: /
     support-x25519mlkem768: true
-- name: 020_AetrisVPN_bed678c1bf
+- name: 008_-_-_-_903c4d9d00
   type: vless
-  server: f1a8d9g.se5.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: grpc
-  tls: true
-  servername: f1a8d9g.se5.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg
-    short-id: 4a77484861415543
-    spider-x: /
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: 5cf02f416c89
-- name: 021_vless_sub3.newvpnsubscribe.cfd_48291_3c64a3d20a
-  type: vless
-  server: sub3.newvpnsubscribe.cfd
-  port: 48291
-  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
-  udp: true
-  network: xhttp
-  tls: true
-  servername: sub3.newvpnsubscribe.cfd
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 98PxLTfspQiyvOJHEp_f0hACDeF7ML4ZKz_rMqv6mW8
-    short-id: f382b41387
-    support-x25519mlkem768: true
-  xhttp-opts:
-    mode: packet-up
-- name: 022_Albania_TG_HardVpn_robot_t.me_rjsxrd_089f47c33f
-  type: vless
-  server: vpn-4b16.al1.wcloud.pw
-  port: 443
-  uuid: 012c68c0-8f80-4f42-a6c3-1c30b775c2c1
+  server: 89.223.6.106
+  port: 24445
+  uuid: e2ea4e27-3497-4174-a085-734d6473f2f2
   udp: true
   network: tcp
   tls: true
-  servername: vpn-4b16.al1.wcloud.pw
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0
-    short-id: dcbb245cace3e01e
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 023_-_2d1ae73f89
-  type: vless
-  server: e60764t.pl7.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: e60764t.pl7.nodegate.club
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
-    short-id: e28362d4f89cc20d
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 024_AetrisVPN_346d9cc74a
-  type: vless
-  server: f3bca5t.se5.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: tcp
-  tls: true
-  servername: f3bca5t.se5.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: -3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo
-    short-id: 7a1d77c38b46e553
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 025_vless_a8083et.de21.nodegate.club_443_19e605dc06
-  type: vless
-  server: a8083et.de21.nodegate.club
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: a8083et.de21.nodegate.club
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
-    short-id: 39496c3904d5ab31
-    support-x25519mlkem768: true
-- name: 026_AetrisVPN_e952815bb6
-  type: vless
-  server: 5da0f2t.de40.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: tcp
-  tls: true
-  servername: 5da0f2t.de40.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: wlk0wR76szPRM8sZx_s0ARqzHreR-JYQGh8lW2wNFlg
-    short-id: 940b4190cc186320
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 027_-_3a4913c478
-  type: vless
-  server: h6.smart-life.agency
-  port: 443
-  uuid: 008b075f-7e6a-4671-ba93-37a6659d4be3
-  udp: true
-  network: grpc
-  tls: true
-  servername: h6.smart-life.agency
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
-    short-id: 316d0a3751f3122d
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: google.storage.v2.Storage
-- name: 028_Sweden_Stockholm_BL_0ba5ad8f31
-  type: hysteria2
-  server: 2.27.23.242
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: se-reserv.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-- name: 029_AetrisVPN_c5d0e3c835
-  type: vless
-  server: 179e8ft.us3.nodegate.club
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: tcp
-  tls: true
-  servername: 179e8ft.us3.nodegate.club
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: RH8zY6GSVhUlK6Syor-YAuSEzXHsat_8qjjFU9Bj_Bo
-    short-id: 124d6c010d03e1af
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 030_United_States_Chicago_BL_672628dec8
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 031_United_States_Chicago_BL_522fc92a57
-  type: vmess
-  server: 172.66.203.67
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 032_vless_orbit884.quorven.org_443_72ce3299ac
-  type: vless
-  server: orbit884.quorven.org
-  port: 443
-  uuid: 97d77144-5d92-41dd-994c-c4a3004fe4f0
-  udp: true
-  network: tcp
-  tls: true
-  servername: orbit884.quorven.org
+  servername: storage.yandexcloud.net
   client-fingerprint: chrome
   flow: xtls-rprx-vision
   reality-opts:
-    public-key: 1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI
-    short-id: e6ceaacce552a2fc
+    public-key: 5ynvJNBVMO6X86JtXfa1eelKE9dQh9q9693X1rA23wo
+    short-id: 026cb5f83f28c41b
     support-x25519mlkem768: true
-- name: 033_AetrisVPN_84d11644da
+- name: 009_-_-_56ab7dd285
   type: vless
-  server: s.55-p1.kdns.fr
+  server: ger2.nihaoschool.space
   port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  udp: true
-  network: grpc
-  tls: true
-  servername: s.55-p1.kdns.fr
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  grpc-opts:
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-- name: 034_United_States_Chicago_BL_0afd9af0f4
-  type: vmess
-  server: 172.67.152.183
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 035_AetrisVPN_4b7dbe21e4
-  type: vless
-  server: 3f36efx.us3.nodegate.club
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  uuid: dfcaf0b8-9391-4707-bc39-27f9f0ddc93b
   udp: true
   network: xhttp
   tls: true
-  servername: 3f36efx.us3.nodegate.club
+  servername: cavestory.one
   client-fingerprint: chrome
   reality-opts:
-    public-key: MZ4gU15YKDBw7SFEdhkuyBuG4I6J_EM6Mcbb0o-mbUA
-    short-id: 0b503d1293abba47
-    spider-x: /
+    public-key: ZmVLwJu10iPSm16Mk_1n1cFmCPx3LDl1G06ATfxx2Sc
+    short-id: 44ad4a50
     support-x25519mlkem768: true
   xhttp-opts:
-    path: /7fb870625004
-    mode: auto
-- name: 036_Singapore_Singapore_Outram_BL_223fffe0ed
-  type: vless
-  server: support.zoom.us
-  port: 80
-  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: sg2.encryzon.com
-- name: 037_United_States_Orem_BL_60a61ea930
+    path: /qhq8AVkC3dOplREg
+    mode: stream-one
+- name: 010_Anycast-IP_CIDR_t.me_rjsxrd_0faae4179f
   type: hysteria2
-  server: 2.26.6.2
+  server: vpn2.line.sdcsduhsdhfgsdf.ru
   port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
+  password: deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9
   tls: true
   udp: true
-  servername: pl.alderfield.apruxdomain.xyz
-- name: 038_United_States_Chicago_BL_1c823ffd2e
-  type: vmess
-  server: 172.67.152.183
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-- name: 039_t.me_freekesha21_f61673b512
-  type: vless
-  server: platform118.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  network: ws
-  client-fingerprint: chrome
-  ws-opts:
-    path: /platform118
-    headers:
-      Host: platform118.golnamakcert.top
-- name: 040_-_-_42e2c8bbfc
-  type: vless
-  server: 179.254.148.55
-  port: 443
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  udp: true
-  network: tcp
-  tls: true
-  servername: ger4.nfnpx.online
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 041_t.me_freekesha21_aefb83c455
-  type: vless
-  server: 16b245t.us15.safetunn.shop
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: tcp
-  tls: true
-  servername: 16b245t.us15.safetunn.shop
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
-    short-id: 3cf39a81d92c6ad4
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 042_United_States_Chicago_BL_d84814136a
-  type: vmess
-  server: 172.67.152.183
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 043_t.me_freekesha21_da0a1b1a63
-  type: vless
-  server: platform118.golnamakcert.top
-  port: 80
-  uuid: e13cf851-b4fd-413b-8d49-146e6eb8e5d4
-  udp: true
-  network: ws
-  servername: platform118.golnamakcert.top
-  ws-opts:
-    path: /platform118
-- name: 044_Full_FreeCFGHub_526e6ffe1b
-  type: hysteria2
-  server: 150.230.229.100
-  port: 20000
-  password: CyG0RFxMjzs41uQD4OLuHQ==
-  tls: true
-  udp: true
-  servername: hy2-br2.whuiy.xyz
-  obfs: salamander
-  obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
-- name: 045_Sweden_Stockholm_BL_80aeff6505
-  type: hysteria2
-  server: 2.26.101.147
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: se.alderfield.apruxdomain.xyz
-  alpn:
-  - h2
-- name: 046_hysteria2_3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com_443_9d29cd2bae
-  type: hysteria2
-  server: 3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com
-  port: 443
-  password: 9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9
-  tls: true
-  udp: true
-  servername: 3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com
-- name: 047_Norway_CIDR_t.me_rjsxrd_be2db0065e
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  network: grpc
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-    multi-mode: true
-- name: 048_AetrisVPN_5283830c91
-  type: vmess
-  server: 172.66.203.67
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 049_United_States_Orem_BL_2af5a98e10
-  type: hysteria2
-  server: 2.26.6.2
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: pl.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-- name: 050_vless_cdn-eu3.xecox.com_2053_c5561b3b8a
-  type: vless
-  server: cdn-eu3.xecox.com
-  port: 2053
-  uuid: caae1933-40df-4835-914b-28548e98e320
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cdn-ams1.xecox.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE
-    short-id: 6e73f574962fd13b
-    support-x25519mlkem768: true
-  xhttp-opts:
-    path: /cdn-edge
-    mode: auto
-- name: 051_United_States_Chicago_BL_6d5c842b8f
-  type: vmess
-  server: 172.64.229.21
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  alpn:
-  - 'null'
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 052_Japan_Minoh_Saitoaokita_BL_ae7b04f5d8
-  type: hysteria2
-  server: 129.225.181.46
-  port: 8443
-  password: oracle_hy2_pass_2026
-  tls: true
-  udp: true
-  servername: 129.225.181.46
-  skip-cert-verify: true
-- name: 053_Sweden_Stockholm_BL_9245ce9f1e
-  type: hysteria2
-  server: se-reserv.alderfield.apruxdomain.xyz
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: se-reserv.alderfield.apruxdomain.xyz
-- name: 054_United_States_Chicago_BL_4330629af0
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: true
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 055_Hong_Kong_Shuen_Wan_BL_7bd817935a
-  type: hysteria2
-  server: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  port: 443
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 056_The_Netherlands_Amsterdam_BL_4d67c0728a
-  type: hysteria2
-  server: nl.alderfield.apruxdomain.xyz
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: nl.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-- name: 057_Norway_CIDR_t.me_rjsxrd_e9beb95913
-  type: vless
-  server: 176.108.243.97
-  port: 9881
-  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
-  udp: true
-  network: grpc
-  tls: true
-  servername: dl.google.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
-    short-id: aabb
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: grpc-tunnel
-    multi-mode: true
-- name: 058_-_d6fcebdf00
-  type: vless
-  server: 13.143.239.156
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: grpc
-  tls: true
-  servername: 020684g.us3.nodegate.club
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o
-    short-id: 49fc8f7b5d9f71ad
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: 7d66dffa43a4
-- name: 059_AetrisVPN_095f645766
-  type: vless
-  server: 1.55-p1.kdns.fr
-  port: 443
-  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
-  udp: true
-  network: grpc
-  tls: true
-  servername: 1.55-p1.kdns.fr
-  client-fingerprint: chrome
-  alpn:
-  - h2
-  - http/1.1
-  grpc-opts:
-    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
-- name: 060_Singapore_Singapore_Jurong_East_BL_b216a92851
-  type: vmess
-  server: sg-vm.5577472.xyz
-  port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: sg-vm.5577472.xyz
-  ws-opts:
-    path: /vmess-argo?ed=2560
-    headers:
-      Host: sg-vm.5577472.xyz
-- name: 061_hysteria2_ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com_443_4cf00c38f8
-  type: hysteria2
-  server: ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com
-  port: 443
-  password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com
-- name: 062_hysteria2_ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com_443_d2834d33b3
-  type: hysteria2
-  server: ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com
-  port: 443
-  password: adbd0a82-3336-11ed-bd7c-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: ab6440be-tmm5c0-truoje-1uni.hk3.hyhuawei.com
-- name: 063_dafei.de_89_IPV4_66f3822482
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 064_hysteria2_a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com_443_b3a2d1f360
-  type: hysteria2
-  server: a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com
-  port: 443
-  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com
-- name: 065_hysteria2_5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com_443_c06f720c0f
-  type: hysteria2
-  server: 5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com
-  port: 443
-  password: a305ac08-d136-11ee-b6db-f23c91cfbbc9
-  tls: true
-  udp: true
-  servername: 5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com
-- name: 066_DeltaKroneckerGithub_3021_IPV4_6ec3e90cfd
-  type: vmess
-  server: 172.64.145.93
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 067_AetrisVPN_db9c53e729
-  type: vmess
-  server: 104.18.42.163
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 068_Hong_Kong_Shuen_Wan_BL_85b2744060
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: 6857f1bc-f27b-11ea-87ad-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: ef9e35ce-tpneo0-tzxeoy-hns7.hk3.hyhuawei.com
-- name: 069_United_States_Chicago_BL_dbc62c7819
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 070_AetrisVPN_8155ada649
-  type: vmess
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 071_United_States_Chicago_BL_ba22241791
-  type: vmess
-  server: 104.18.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 072_United_States_Chicago_BL_3bdc67197c
-  type: vmess
-  server: 104.18.37.116
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 073_United_States_Chicago_BL_07bc876bb3
-  type: vmess
-  server: cf.090227.xyz
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 074_dafei.de_26_IPV4_467e433e23
-  type: vmess
-  server: www.shopify.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 075_United_States_Chicago_BL_dba015d1e7
-  type: vmess
-  server: cf.877771.xyz
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-- name: 076_Hong_Kong_Shuen_Wan_BL_4446f16126
-  type: hysteria2
-  server: 28bae527-tmm5c0-u5ip77-duku.hk3.hyhuawei.com
-  port: 443
-  password: 8e0f8ef2-5fe3-11ec-a8bf-f23c91cfbbc9
-  tls: true
-  udp: true
-  servername: 28bae527-tmm5c0-u5ip77-duku.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 077_Hong_Kong_Shuen_Wan_BL_e35d1dacef
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: 206d5e78-tpneo0-ttyjoe-ieln.hk3.hyhuawei.com
-- name: 078_AetrisVPN_68e4095c91
-  type: vless
-  server: 6d3546t.us15.safetunn.shop
-  port: 443
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  udp: true
-  network: grpc
-  tls: true
-  servername: 6d3546t.us15.safetunn.shop
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: nbm7rRgzblmF7xJyGKx45V2yvADXgMZhIxxus-P1nS0
-    short-id: b6dc53ec6a889fa6
-    spider-x: /
-    support-x25519mlkem768: true
-- name: 079_Hong_Kong_Shuen_Wan_BL_28663ffad4
-  type: hysteria2
-  server: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
-  port: 443
-  password: 8bb68d04-6973-11ee-b518-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: 0cf86c58-tpneo0-tpv2b9-1o8ak.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 080_Hong_Kong_Shuen_Wan_BL_c52ff43d6a
-  type: hysteria2
-  server: ac91889e-tmm5c0-u3xqxa-1q91p.hk3.hyhuawei.com
-  port: 443
-  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: ac91889e-tmm5c0-u3xqxa-1q91p.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 081_Singapore_Singapore_Jurong_East_BL_fa5ed83e1c
-  type: vmess
-  server: sg-vm.5577472.xyz
-  port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: sg-vm.5577472.xyz
-  ws-opts:
-    path: /vmess-argo
-- name: 082_Japan_Minoh_Saitoaokita_BL_9dc67aaf8f
-  type: hysteria2
-  server: 129.225.181.46
-  port: 8443
-  password: oracle_hy2_pass_2026
-  tls: true
-  udp: true
-  servername: 'off'
-  skip-cert-verify: true
-- name: 083_vmess-1827158157_7976b6c5e3
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-- name: 084_Hong_Kong_Shuen_Wan_BL_d5a97f115c
-  type: hysteria2
-  server: 64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com
-  port: 443
-  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: 64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 085_Full_FreeCFGHub_5b523dca3b
-  type: hysteria2
-  server: 193.122.106.29
-  port: 20000
-  password: C0DD7bgChaltqnh/T2az6ijM
-  tls: true
-  udp: true
-  servername: hy2-kr.whuiy.xyz
-  obfs: salamander
-  obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 086_Japan_Minoh_Saitoaokita_BL_aba6c12879
-  type: hysteria2
-  server: 129.225.181.46
-  port: 8443
-  password: oracle_hy2_pass_2026
-  tls: true
-  udp: true
-  servername: bing.com
-  skip-cert-verify: true
-- name: 087_AetrisVPN_e01e76d904
-  type: vless
-  server: 020684g.us3.nodegate.club
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: grpc
-  tls: true
-  servername: 020684g.us3.nodegate.club
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o
-    short-id: 49fc8f7b5d9f71ad
-    spider-x: /
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: 7d66dffa43a4
-- name: 088_Hong_Kong_Shuen_Wan_BL_2843cecc62
-  type: hysteria2
-  server: a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com
-  port: 443
-  password: f93486ce-cc84-11ed-9e98-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: a044c416-tmkao0-u4zg37-1jcwu.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 089_Hong_Kong_Shuen_Wan_BL_bb84595b1b
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: e4f43c44-tpsyo0-u1vxv2-v3c2.hk3.hyhuawei.com
-- name: 090_Hong_Kong_Shuen_Wan_BL_8dea9a1f97
-  type: hysteria2
-  server: e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com
-  port: 443
-  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 091_Hong_Kong_Shuen_Wan_BL_268c4ea0a4
-  type: hysteria2
-  server: 3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com
-  port: 443
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: 3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 092_dafei.de_06_cc4ade5567
-  type: vmess
-  server: guanwang.awsno.com
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 093_Hong_Kong_Shuen_Wan_BL_19781ad5e8
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: bd515574-3b10-11ee-ac14-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: 919d571e-tpneo0-tu0ezx-1m7l4.hk3.hyhuawei.com
-- name: 094_Hong_Kong_Shuen_Wan_BL_16c2b2a4bf
-  type: hysteria2
-  server: e4f43c44-tpsyo0-u1vxv2-v3c2.hk3.hyhuawei.com
-  port: 443
-  password: 5f091cbe-fb34-11ea-9777-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: e4f43c44-tpsyo0-u1vxv2-v3c2.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 095_hysteria2_159.13.55.48_20000_430dade65b
-  type: hysteria2
-  server: 159.13.55.48
-  port: 20000
-  password: b42d90fa667942aebc734d60
-  tls: true
-  udp: true
-  servername: hy2-au2.whuiy.xyz
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-- name: 096_hysteria2_120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com_443_80b80bbaa1
-  type: hysteria2
-  server: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
-  port: 443
-  password: a4c9b7cc-a816-11ed-9f65-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: 120f2c88-tpneo0-tsr0v9-4lg6.hk3.hyhuawei.com
-- name: 097_Singapore_Singapore_Jurong_East_BL_147a43e467
-  type: vmess
-  server: sg-vm.5577472.xyz
-  port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: sg-vm.5577472.xyz
-  ws-opts:
-    path: /vmess-argo
-    headers:
-      Host: sg-vm.5577472.xyz
-- name: 098_Hong_Kong_Shuen_Wan_BL_fce23f86ac
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: 3f514ea2-4662-11ed-a8bf-f23c91cfbbc9
-  tls: true
-  udp: true
-  servername: d13a9838-tpsyo0-tsvp7t-1kcpe.hk3.hyhuawei.com
-- name: 099_Japan_Minoh_Saitoaokita_BL_4597f2a44f
-  type: hysteria2
-  server: 129.225.181.46
-  port: 8443
-  password: oracle_hy2_pass_2026
-  tls: true
-  udp: true
-  servername: bing.com
-  alpn:
-  - h3
-  skip-cert-verify: true
-- name: 100_United_States_Secaucus_BL_cb2296fe6f
-  type: vless
-  server: cc.88-02.kdns.fr
-  port: 443
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cc.88-02.kdns.fr
-  alpn:
-  - h3
-  xhttp-opts:
-    path: /czTFOTUIUFby5SWG0UxqQZDet5H
-    host: cc.88-02.kdns.fr
-    mode: auto
-- name: 101_._._BL_ffe62adbb9
-  type: hysteria2
-  server: a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com
-  port: 443
-  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 102_Hong_Kong_Shuen_Wan_BL_41edbfa9f7
-  type: hysteria2
-  server: ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com
-  port: 443
-  password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 103_Hong_Kong_Shuen_Wan_BL_ca59eaf7f4
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: 8d0ec7cc-eefa-11ee-9b59-f23c91cfbbc9
-  tls: true
-  udp: true
-  servername: 4455c49c-tpneo0-tvb36r-1qwom.hk3.hyhuawei.com
-  alpn:
-  - h3
-- name: 104_Hong_Kong_Shuen_Wan_BL_c86ed50c3b
-  type: hysteria2
-  server: 119.236.249.180
-  port: 443
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  alpn:
-  - h3
-- name: 105_United_States_Newark_Central_Business_District_BL_9f0893ef47
-  type: hysteria2
-  server: fi-reserv.alderfield.apruxdomain.xyz
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: fi-reserv.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-- name: 106_AetrisVPN_39990ce274
-  type: vless
-  server: fdd919g.de40.hopnode.icu
-  port: 443
-  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
-  udp: true
-  network: grpc
-  tls: true
-  servername: fdd919g.de40.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 0_Q2mimWsTx9hOnAYlXSUkiFPP599SLbsjHpLWOHMzE
-    short-id: 9e2a54a22596a95d
-    spider-x: /
-    support-x25519mlkem768: true
-  grpc-opts:
-    grpc-service-name: ef359a01db50
-- name: 107_Singapore_Singapore_Jurong_East_BL_b9e0c61e23
-  type: vmess
-  server: sg-vm.5577472.xyz
-  port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: sg-vm.5577472.xyz
-  ws-opts:
-    path: /vmess-argo
-    headers:
-      Host: sg-vm.5577472.xyz
-- name: 108_United_States_Newark_Central_Business_District_BL_238b3c2260
-  type: hysteria2
-  server: fi-reserv.alderfield.apruxdomain.xyz
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: fi-reserv.alderfield.apruxdomain.xyz
-- name: 109_hysteria2_ac91889e-tmm5c0-u3xqxa-1q91p.hk3.hyhuawei.com_443_8606faee43
-  type: hysteria2
-  server: ac91889e-tmm5c0-u3xqxa-1q91p.hk3.hyhuawei.com
-  port: 443
-  password: c11ff50c-f582-11ee-94df-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: ac91889e-tmm5c0-u3xqxa-1q91p.hk3.hyhuawei.com
-- name: 110_United_States_Los_Angeles_BL_64c464d410
-  type: vless
-  server: ddddddd.r0-6.cc.cd
-  port: 443
-  uuid: da988d4c-540f-4719-896e-a878812bad69
-  udp: true
-  network: xhttp
-  tls: true
-  servername: ddddddd.r0-6.cc.cd
-  client-fingerprint: android
-  alpn:
-  - http/1.1
-  xhttp-opts:
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
-    host: ddddddd.r0-6.cc.cd
-    mode: auto
-- name: 111_United_States_Chicago_BL_3ac2761d06
-  type: vmess
-  server: 172.66.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-- name: 112_United_States_Chicago_BL_f2a2be3073
-  type: vmess
-  server: 104.17.147.222
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 113_Hong_Kong_Shuen_Wan_BL_329b09ebad
-  type: hysteria2
-  server: 0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com
-  port: 443
-  password: 31676725-b0fd-fed2-c857-2da8ce5a6e4f
-  tls: true
-  udp: true
-  servername: 0140873d-tpp9c0-tuu6ec-jjv2.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 114_Hong_Kong_Shuen_Wan_BL_ae0bb134e9
-  type: hysteria2
-  server: 83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com
-  port: 443
-  password: 40fb1315-191a-11ed-b0ca-f23c91cfbbc9
-  tls: true
-  udp: true
-  servername: 83f84903-tmkao0-tqsp0c-1imi4.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 115_United_States_Chicago_BL_a6c3cab396
-  type: vmess
-  server: cf.0sm.com
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 116_Singapore_Singapore_Jurong_East_BL_17e7b20201
-  type: vmess
-  server: sg-vm.5577472.xyz
-  port: 443
-  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: sg-vm.5577472.xyz
-  ws-opts:
-    path: /vmess-argo
-- name: 117_Hong_Kong_Shuen_Wan_BL_1956d24e58
-  type: hysteria2
-  server: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  port: 443
-  password: 336501b6-51d2-11ee-a993-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: d16ed1e3-tpneo0-uaf248-1c9em.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 118_Hong_Kong_Shuen_Wan_BL_1aeeb01b92
-  type: hysteria2
-  server: 2b0b3ce1-tpneo0-tubliy-1la7v.hk3.hyhuawei.com
-  port: 443
-  password: 460749c2-bcef-11ee-89fc-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: 2b0b3ce1-tpneo0-tubliy-1la7v.hk3.hyhuawei.com
-- name: 119_HY_5463_t.me_rjsxrd_3db3f7b3b0
-  type: hysteria2
-  server: 159.13.55.48
-  port: 20000
-  password: b42d90fa667942aebc734d60
-  tls: true
-  udp: true
-  servername: hy2-au2.whuiy.xyz
-  obfs: salamander
-  obfs-password: b42d90fa667942aebc734d60
-- name: 120_hysteria2_20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com_443_47aab3777e
-  type: hysteria2
-  server: 20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com
-  port: 443
-  password: 5acc7a7c-d7ea-11eb-8673-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: 20247da3-tmm5c0-u1dz9j-12hj8.hk3.hyhuawei.com
-- name: 121_United_States_Secaucus_BL_2a00c14d37
-  type: vless
-  server: c.88-02.kdns.fr
-  port: 443
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  udp: true
-  network: xhttp
-  tls: true
-  servername: c.88-02.kdns.fr
-  alpn:
-  - h3
-  xhttp-opts:
-    path: /czTFOTUIUFby5SWG0UxqQZDet5H
-    host: c.88-02.kdns.fr
-    mode: auto
-- name: 122_hysteria2_afff177b-tpneo0-tqgocx-1plv4.hk3.hyhuawei.com_443_18a93cb990
-  type: hysteria2
-  server: afff177b-tpneo0-tqgocx-1plv4.hk3.hyhuawei.com
-  port: 443
-  password: 28213b50-7ed5-11ee-add6-f23c91369f2d
-  tls: true
-  udp: true
-  servername: afff177b-tpneo0-tqgocx-1plv4.hk3.hyhuawei.com
-- name: 123_United_States_Chicago_BL_3ea733d0eb
-  type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 124_US___IPV4_8_d9467d24db
-  type: vmess
-  server: 104.18.42.163
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: guanwang.awsno.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /hls/cctv5phd.m3u8
-    headers:
-      Host: guanwang.awsno.com
-- name: 125_United_States_Chicago_BL_de2929dfe4
-  type: vmess
-  server: cf.0sm.com
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 126_United_States_Chicago_BL_562bf4d808
-  type: vmess
-  server: 104.21.80.180
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 127_hysteria2_bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com_443_f8a1c1d9d6
-  type: hysteria2
-  server: bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com
-  port: 443
-  password: ae5338ae-9a70-58c9-3d47-7d54a5675715
-  tls: true
-  udp: true
-  servername: bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com
-- name: 128_United_States_Chicago_BL_63f64ec96d
-  type: vmess
-  server: 188.114.99.137
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 129_United_States_Chicago_BL_033e8ae8ce
-  type: vmess
-  server: 104.17.0.1
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 130_hysteria2_ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com_443_b72681b776
-  type: hysteria2
-  server: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-  port: 443
-  password: bdf3e15e-c64c-11ea-82ef-f23c9164ca5d
-  tls: true
-  udp: true
-  servername: ef5e3182-tpneo0-tsdg75-tlhh.hk3.hyhuawei.com
-- name: 131_AetrisVPN_0e014848cc
-  type: vmess
-  server: 104.17.136.198
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 132_hysteria2_5af305e9-tmm5c0-ttyjoe-ieln.hk3.hyhuawei.com_443_132c172c51
-  type: hysteria2
-  server: 5af305e9-tmm5c0-ttyjoe-ieln.hk3.hyhuawei.com
-  port: 443
-  password: f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: 5af305e9-tmm5c0-ttyjoe-ieln.hk3.hyhuawei.com
-- name: 133_hysteria2_47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com_443_8697328aca
-  type: hysteria2
-  server: 47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com
-  port: 443
-  password: 94d40708-8273-11ea-8fc9-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: 47a72acf-tpneo0-tqgoxo-mv7m.hk3.hyhuawei.com
-- name: 134_United_States_Secaucus_BL_29c7c8cf19
-  type: vless
-  server: c.88-02.kdns.fr
-  port: 443
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  udp: true
-  network: xhttp
-  tls: true
-  servername: c.88-02.kdns.fr
-  alpn:
-  - h3
-  xhttp-opts:
-    path: /nD2OP0o6gTVDnxlb
-    host: c.88-02.kdns.fr
-    mode: auto
-- name: 135_United_States_Chicago_BL_656f049776
-  type: vmess
-  server: 104.16.0.1
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
-  ws-opts:
-    path: /ws?ed=2048
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 136_United_States_Secaucus_BL_f36fddf274
-  type: vless
-  server: cccc.88-02.kdns.fr
-  port: 443
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cccc.88-02.kdns.fr
-  alpn:
-  - h3
-  xhttp-opts:
-    path: /czTFOTUIUFby5SWG0UxqQZDet5H
-    host: cccc.88-02.kdns.fr
-    mode: auto
-- name: 137_hysteria2_64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com_443_9175130993
-  type: hysteria2
-  server: 64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com
-  port: 443
-  password: 6d4abac0-86e6-11ef-83cc-f23c913c8d2b
-  tls: true
-  udp: true
-  servername: 64d3ec36-tpneo0-tw2fdz-1s824.hk3.hyhuawei.com
-- name: 138_United_States_Chicago_BL_2641a54468
-  type: vmess
-  server: 104.21.7.133
-  port: 443
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  tls: true
-  servername: vmess.lbw666.dpdns.org
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 139_The_Netherlands_Amsterdam_BL_dc43f4c7f0
-  type: hysteria2
-  server: 201.58.182.202
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: nl.alderfield.apruxdomain.xyz
-  alpn:
-  - h3
-- name: 140_United_States_Chicago_BL_981c19ac4f
-  type: vmess
-  server: 172.67.187.145
-  port: 80
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
-  udp: true
-  network: ws
-  servername: vmess.lbw666.dpdns.org
-  skip-cert-verify: true
-  ws-opts:
-    path: /ws
-    headers:
-      Host: vmess.lbw666.dpdns.org
-- name: 141_United_States_Secaucus_BL_83864f9948
-  type: vless
-  server: cc.88-02.kdns.fr
-  port: 443
-  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
-  udp: true
-  network: xhttp
-  tls: true
-  servername: cc.88-02.kdns.fr
-  alpn:
-  - h3
-  xhttp-opts:
-    path: /nD2OP0o6gTVDnxlb
-    host: cc.88-02.kdns.fr
-    mode: auto
-- name: 142_vless_cdn-mow2.xecox.com_2053_712e7e2a4b
+  servername: vpn.line.sdcsduhsdhfgsdf.ru
+- name: 011_CYBERPORTAL_White_List_78_t.me_rjsxrd_712e7e2a4b
   type: vless
   server: cdn-mow2.xecox.com
   port: 2053
@@ -1829,58 +159,164 @@ proxies:
   xhttp-opts:
     path: /cdn-edge
     mode: auto
-- name: 143_._._BL_8dc8575b51
-  type: hysteria2
-  server: 3362983f-tpneo0-twuk0i-1hzyr.hk3.hyhuawei.com
-  port: 443
-  password: 3be8cba8-b721-11ec-8b04-f23c91cfbbc9
-  tls: true
-  udp: true
-  servername: 3362983f-tpneo0-twuk0i-1hzyr.hk3.hyhuawei.com
-  skip-cert-verify: true
-- name: 144_United_States_Newark_Central_Business_District_BL_16f7b2cca3
-  type: hysteria2
-  server: 48.102.142.245
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  tls: true
-  udp: true
-  servername: fi-reserv.alderfield.apruxdomain.xyz
-- name: 145_2_t.me_rjsxrd_9d9def1849
+- name: 012_LTE_5G_ee76c0b54f
   type: vless
-  server: 168.113.143.80
+  server: 95.129.236.149
   port: 443
-  uuid: d6f86ea2-e932-1b61-aa54-e5203d42c173
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  udp: true
+  network: ws
+  tls: true
+  servername: d.nehtar.ru
+  client-fingerprint: firefox
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /gateway/v1/ws/ed538a1fa54bd54fb14352a847675357
+- name: 013_vless_e60764t.pl7.nodegate.club_443_612532b940
+  type: vless
+  server: e60764t.pl7.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
   udp: true
   network: tcp
   tls: true
-  servername: charts.larchstatic.com
+  servername: e60764t.pl7.nodegate.club
   client-fingerprint: chrome
-  flow: xtls-rprx-vision
   reality-opts:
-    public-key: pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw
-    short-id: 165001f96060b6bd
-    spider-x: /v/7zpcwottodxve
+    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
+    short-id: e28362d4f89cc20d
     support-x25519mlkem768: true
-- name: 146_United_States_St_Louis_Downtown_BL_b9edf1538a
+- name: 014_LTE_5G_3a4913c478
+  type: vless
+  server: h6.smart-life.agency
+  port: 443
+  uuid: 008b075f-7e6a-4671-ba93-37a6659d4be3
+  udp: true
+  network: grpc
+  tls: true
+  servername: h6.smart-life.agency
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0
+    short-id: 316d0a3751f3122d
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: google.storage.v2.Storage
+- name: 015_United_States_Chicago_BL_9eea4d6b89
   type: vmess
-  server: 188.114.97.6
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  server: cf.877771.xyz
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   alterId: 0
   cipher: auto
   udp: true
   network: ws
   tls: true
-  servername: v2ray1.dozapp.xyz
-  client-fingerprint: chrome
-  alpn:
-  - http/1.1
+  servername: vmess.lbw666.dpdns.org
   ws-opts:
-    path: /lMnsZUN4/
+    path: /ws?ed=2048
+- name: 016_United_States_Secaucus_BL_08d7c6aeb8
+  type: vless
+  server: ppppppppp.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ppppppppp.044444444.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+    host: ppppppppp.044444444.xyz
+    mode: auto
+- name: 017_-_6bab209541
+  type: vless
+  server: trz.2drive.sbs
+  port: 8880
+  uuid: 31e34c54-4980-49ac-bc5d-c765fe8d5d68
+  udp: true
+  network: tcp
+  tls: true
+  servername: stage.partners.nvbugs.nvidia.com
+  client-fingerprint: chrome
+  skip-cert-verify: true
+  reality-opts:
+    public-key: DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4
+    short-id: 3d97b991
+    spider-x: /14e1097f3537374
+    support-x25519mlkem768: true
+- name: 018_vless-2103418635_0291be871b
+  type: vless
+  server: support.zoom.us
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  network: ws
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
     headers:
-      Host: v2ray1.dozapp.xyz
-- name: 147_120215312_t.me_rjsxrd_cd4f6f37ec
+      Host: sg2.encryzon.com
+- name: 019_vless_45.88.161.6_443_29ea33ce62
+  type: vless
+  server: 45.88.161.6
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: e60764t.pl2.safetunn.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: PELR6pxfhmhxKDgNzqGSF8TmZvlPs4qTzy6kPHcfDxU
+    short-id: e28362d4f89cc20d
+    support-x25519mlkem768: true
+- name: 020_NL_31_VLESS_540ms_a4c92c3199
+  type: vless
+  server: d0c101t.nl28.nodegate.club
+  port: 443
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  udp: true
+  network: tcp
+  tls: true
+  servername: d0c101t.nl28.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 2_itmOTpMV6mdf7neUmSvT1Joigr-LNfJlcnroDLSzw
+    short-id: a15a44d6eaab6cab
+    support-x25519mlkem768: true
+- name: 021_TR_27_VLESS_400ms_62d5228433
+  type: vless
+  server: 2dfe33t.de9.hopnode.icu
+  port: 443
+  uuid: bce0bca0-e75a-466c-b660-911a0f656586
+  udp: true
+  network: tcp
+  tls: true
+  servername: 2dfe33t.de9.hopnode.icu
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ALRtUb9faEZlCRWEsoTcfWoQQps_xb6VQGgBgXV32W8
+    short-id: 644974a8892e1c7a
+    support-x25519mlkem768: true
+- name: 022_SE_52_VLESS_933ms_68c350151a
+  type: vless
+  server: 138.124.26.116
+  port: 8880
+  uuid: 31e34c54-4980-49ac-bc5d-c765fe8d5d68
+  udp: true
+  network: tcp
+  tls: true
+  servername: stage.partners.nvbugs.nvidia.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: DjfogSJGYLFcYrXArooP3QAApuHNJERdTSGVP-8m9V4
+    short-id: 3d97b991
+    support-x25519mlkem768: true
+- name: 023_Germany_CIDR_CDN_t.me_rjsxrd_0b6554127c
   type: vless
   server: a58n97qm.newdomain.pro
   port: 443
@@ -1895,7 +331,283 @@ proxies:
     public-key: EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8
     short-id: 24bdc58c105351b9
     support-x25519mlkem768: true
-- name: 148_United_States_Secaucus_BL_75350fe572
+- name: 024_Singapore_Singapore_Outram_BL_a1aab0535e
+  type: vless
+  server: 188.114.99.137
+  port: 80
+  uuid: 018a0a24-2004-4a65-9a84-45b90773ba2a
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: sg2.encryzon.com
+- name: 025_AetrisVPN_68b3cca24c
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 026_hysteria2_794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com_443_e456d68cd4
+  type: hysteria2
+  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
+  port: 443
+  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
+  tls: true
+  udp: true
+  servername: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
+- name: 027_vless_666c5ax.pl2.safetunn.shop_443_69edeabc34
+  type: vless
+  server: 666c5ax.pl2.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: 666c5ax.pl2.safetunn.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: yNaYpFyMOz-IXCl_EeN5MNsjnfp7UD8Kln05HQbA90Q
+    short-id: 46ec3354b646c793
+    support-x25519mlkem768: true
+- name: 028_Anycast-IP_BL_038b4c47f4
+  type: vless
+  server: 104.17.3.81
+  port: 80
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  udp: true
+  network: ws
+  client-fingerprint: unsafe
+  ws-opts:
+    path: //worryfree
+    headers:
+      Host: sg-vless-ws.bypass.id
+- name: 029_Norway_CIDR_t.me_rjsxrd_8aaff63fdc
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: grpc
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+    multi-mode: true
+- name: 030_Norway_CIDR_t.me_rjsxrd_e9beb95913
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: grpc
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+    multi-mode: true
+- name: 031_United_States_Chicago_BL_f9b8319522
+  type: vmess
+  server: 104.17.147.222
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 032_HKG_35_e6ddf18458
+  type: hysteria2
+  server: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
+  port: 443
+  password: ba64cdc5-c79a-326d-8e63-6903be8183a1
+  tls: true
+  udp: true
+  servername: 794d4001-tpneo0-tqc4dn-2rrb.hk3.hyhuawei.com
+  skip-cert-verify: true
+- name: 033_Full_FreeCFGHub_526e6ffe1b
+  type: hysteria2
+  server: 150.230.229.100
+  port: 20000
+  password: CyG0RFxMjzs41uQD4OLuHQ==
+  tls: true
+  udp: true
+  servername: hy2-br2.whuiy.xyz
+  obfs: salamander
+  obfs-password: CyG0RFxMjzs41uQD4OLuHQ==
+- name: 034_United_States_Secaucus_BL_8da9678917
+  type: vless
+  server: c.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: c.88-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /czTFOTUIUFby5SWG0UxqQZDet5H
+    mode: auto
+- name: 035_Japan_Minoh_Saitoaokita_BL_4597f2a44f
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  tls: true
+  udp: true
+  servername: bing.com
+  alpn:
+  - h3
+  skip-cert-verify: true
+- name: 036_United_States_Chicago_BL_02a56e24ee
+  type: vmess
+  server: 104.18.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 037_United_States_Chicago_BL_033e8ae8ce
+  type: vmess
+  server: 104.17.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 038_United_States_Secaucus_BL_844aead3c7
+  type: vless
+  server: cc.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cc.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /czTFOTUIUFby5SWG0UxqQZDet5H
+    host: cc.88-02.kdns.fr
+    mode: auto
+- name: 039_United_States_Secaucus_BL_298a80eaa4
+  type: vless
+  server: ccc.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ccc.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /nD2OP0o6gTVDnxlb
+    host: ccc.88-02.kdns.fr
+    mode: auto
+- name: 040_Japan_Minoh_Saitoaokita_BL_9dc67aaf8f
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  tls: true
+  udp: true
+  servername: 'off'
+  skip-cert-verify: true
+- name: 041_Norway_CIDR_t.me_rjsxrd_a79b331063
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: grpc
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+    multi-mode: true
+- name: 042_United_States_Chicago_BL_81b69e645c
+  type: vmess
+  server: 104.27.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 043_United_States_Orem_BL_60a61ea930
+  type: hysteria2
+  server: 2.26.6.2
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: pl.alderfield.apruxdomain.xyz
+- name: 044_vless_storage-finland.peregrine-sub.net_25353_9cf1fdaa80
+  type: vless
+  server: storage-finland.peregrine-sub.net
+  port: 25353
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  network: tcp
+  tls: true
+  servername: storage-finland.peregrine-sub.net
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY
+    short-id: 664b92f5168dd1b4
+    support-x25519mlkem768: true
+- name: 045_United_States_Secaucus_BL_4073c4c335
   type: vless
   server: ccc.88-02.kdns.fr
   port: 443
@@ -1910,7 +622,639 @@ proxies:
     path: /czTFOTUIUFby5SWG0UxqQZDet5H
     host: ccc.88-02.kdns.fr
     mode: auto
-- name: 149_United_States_Chicago_BL_5f574e8184
+- name: 046_Anycast-IP_BL_23db0d484b
+  type: vmess
+  server: mind-achieve-possession-resource.trycloudflare.com
+  port: 443
+  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: mind-achieve-possession-resource.trycloudflare.com
+  ws-opts:
+    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
+    headers:
+      Host: mind-achieve-possession-resource.trycloudflare.com
+- name: 047_Norway_CIDR_t.me_rjsxrd_10cd313e15
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: grpc
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+    multi-mode: true
+- name: 048_AetrisVPN_db9c53e729
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 049_AetrisVPN_7d61dd9814
+  type: vmess
+  server: guanwang.awsno.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 050_hysteria2_159.13.55.48_20000_430dade65b
+  type: hysteria2
+  server: 159.13.55.48
+  port: 20000
+  password: b42d90fa667942aebc734d60
+  tls: true
+  udp: true
+  servername: hy2-au2.whuiy.xyz
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: b42d90fa667942aebc734d60
+- name: 051_AetrisVPN_6ec3e90cfd
+  type: vmess
+  server: 172.64.145.93
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 052_United_States_Chicago_BL_eef4a11928
+  type: vmess
+  server: cf.0sm.com
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 053_Japan_Minoh_Saitoaokita_BL_aba6c12879
+  type: hysteria2
+  server: 129.225.181.46
+  port: 8443
+  password: oracle_hy2_pass_2026
+  tls: true
+  udp: true
+  servername: bing.com
+  skip-cert-verify: true
+- name: 054_US___IPV4_8_d9467d24db
+  type: vmess
+  server: 104.18.42.163
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 055_United_States_Chicago_BL_f6eb5c2f39
+  type: vmess
+  server: 104.17.136.198
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 056_United_States_Secaucus_BL_cb2296fe6f
+  type: vless
+  server: cc.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cc.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /czTFOTUIUFby5SWG0UxqQZDet5H
+    host: cc.88-02.kdns.fr
+    mode: auto
+- name: 057_AetrisVPN_efadaac4e0
+  type: vless
+  server: bd5102t.de21.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: bd5102t.de21.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c
+    short-id: f1e461de00591667
+    support-x25519mlkem768: true
+  xhttp-opts:
+    mode: auto
+- name: 058_-_c078cd92c6
+  type: vless
+  server: 84.23.52.53
+  port: 2103
+  uuid: 396c8904-49bf-4d4f-828e-ce86298e19f6
+  udp: true
+  network: tcp
+  tls: true
+  servername: 747f0e.relay-edge.net
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 4YFpLhV9HbwlCXzvCL8EfvYe-V-VCuXZIaOWS11lKXI
+    short-id: 11f303a9ff001d7c
+    support-x25519mlkem768: true
+- name: 059_United_States_Secaucus_BL_f36fddf274
+  type: vless
+  server: cccc.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cccc.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /czTFOTUIUFby5SWG0UxqQZDet5H
+    host: cccc.88-02.kdns.fr
+    mode: auto
+- name: 060_United_States_Secaucus_BL_83864f9948
+  type: vless
+  server: cc.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cc.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /nD2OP0o6gTVDnxlb
+    host: cc.88-02.kdns.fr
+    mode: auto
+- name: 061_AetrisVPN_daf10f6b81
+  type: vmess
+  server: 104.26.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+  alpn:
+  - http/1.1
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 062_Full_FreeCFGHub_5b523dca3b
+  type: hysteria2
+  server: 193.122.106.29
+  port: 20000
+  password: C0DD7bgChaltqnh/T2az6ijM
+  tls: true
+  udp: true
+  servername: hy2-kr.whuiy.xyz
+  obfs: salamander
+  obfs-password: C0DD7bgChaltqnh/T2az6ijM
+- name: 063_dafei.de_26_IPV4_467e433e23
+  type: vmess
+  server: www.shopify.com
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 064_United_States_Newark_Central_Business_District_BL_22aa539d90
+  type: hysteria2
+  server: 48.102.142.245
+  port: 443
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  tls: true
+  udp: true
+  servername: fi-reserv.alderfield.apruxdomain.xyz
+- name: 065_United_States_Chicago_BL_af4dc3b8f5
+  type: vmess
+  server: cf.0sm.com
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: cf.0sm.com
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 066_-_3445208454
+  type: vless
+  server: drive-spain.peregrine-sub.net
+  port: 25661
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  udp: true
+  network: tcp
+  tls: true
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
+    support-x25519mlkem768: true
+- name: 067_United_States_Chicago_BL_de2929dfe4
+  type: vmess
+  server: cf.0sm.com
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 068_United_States_Secaucus_BL_10ace31c96
+  type: vless
+  server: wwwwwww.000000500.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: wwwwwww.000000500.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+    host: wwwwwww.000000500.xyz
+    mode: auto
+- name: 069_United_States_Secaucus_BL_96da2ed102
+  type: vless
+  server: ddddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ddddd.044444444.xyz
+  client-fingerprint: chrome
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+    mode: auto
+- name: 070_United_States_Chicago_BL_80aae8b94d
+  type: vmess
+  server: cf.0sm.com
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 071_United_States_Chicago_BL_522fc92a57
+  type: vmess
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 072_USA_7_a726615f44
+  type: vless
+  server: z.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: z.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 073_USA_10_155495b647
+  type: vless
+  server: q.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: q.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 074_Sweden_Stockholm_BL_438eb465f2
+  type: trojan
+  server: 3.163.157.14
+  port: 443
+  password: 01MuG8j_x3TMOZmpJvKij6Vxsd3b2Jz0
+  udp: true
+  tls: true
+  servername: divzqy20ehetp.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /trojan
+    headers:
+      Host: divzqy20ehetp.cloudfront.net
+- name: 075_Germany_Frankfurt_am_Main_BL_c7f9656b6a
+  type: hysteria2
+  server: 2.27.41.111
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: de.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
+- name: 076_USA_9_7d661f7508
+  type: vless
+  server: 0.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: 0.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 077_United_States_Chicago_BL_e5551b519c
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 078_USA_11_09ba3b4f71
+  type: vless
+  server: a.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: a.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 079_United_States_Secaucus_BL_e4565938be
+  type: vless
+  server: ddddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ddddd.044444444.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+    host: ddddd.044444444.xyz
+    mode: auto
+- name: 080_United_States_Chicago_BL_fd0533ab14
+  type: vmess
+  server: 104.18.37.116
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 081_vless_bd5102t.de21.nodegate.club_443_02185cc7ea
+  type: vless
+  server: bd5102t.de21.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: bd5102t.de21.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Pqksz2cHOdZzR5-8MJtxfGVNDyoDStc2TatTgB3_33c
+    short-id: f1e461de00591667
+    support-x25519mlkem768: true
+  xhttp-opts: {}
+- name: 082_NL_44_VLESS_1359ms_3604f6e1cf
+  type: vless
+  server: df1fa7t.fi6.hopnode.icu
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: df1fa7t.fi6.hopnode.icu
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: ZekQDzATZuBXxxkszb01Z5Xy7Cmneyaf5e8LgWWmKi4
+    short-id: 371542a1abe2b9f7
+    support-x25519mlkem768: true
+- name: 083_VL_._1263_t.me_rjsxrd_a6e61a46ad
+  type: vless
+  server: ea22e7t.es4.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: ea22e7t.es4.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: tc2A9SqxwO5DPLv8gk3grcs7S03IooBQwcWRQP1IDF8
+    short-id: efe2b02155fac1e4
+    spider-x: /
+    support-x25519mlkem768: true
+- name: 084_SC_47_VLESS_1554ms_19e605dc06
+  type: vless
+  server: a8083et.de21.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: a8083et.de21.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Y81QCjOMhz6jTlUqV-GZNlF0JVt51Xy33Ssag6y6STM
+    short-id: 39496c3904d5ab31
+    support-x25519mlkem768: true
+- name: 085_USA_6_d4e58ca218
+  type: vless
+  server: zzzzzzzz.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: zzzzzzzz.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 086_Hong_Kong_Central_BL_4b004dd9c2
+  type: hysteria2
+  server: 1198e214-tpsyo0-tphxte-1h5u7.hk3.hyhuawei.com
+  port: 443
+  password: e3fdbd22-8c17-11ee-ace4-f23c913c8d2b
+  tls: true
+  udp: true
+  servername: 1198e214-tpsyo0-tphxte-1h5u7.hk3.hyhuawei.com
+  skip-cert-verify: true
+- name: 087_United_States_Newark_Central_Business_District_BL_3e9e7efb24
+  type: hysteria2
+  server: 48.102.142.245
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: fi-reserv.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+- name: 088_United_States_Chicago_BL_e235924d62
+  type: vmess
+  server: 188.114.99.137
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 089_Anycast-IP_BL_1396b08f54
+  type: hysteria2
+  server: genshin-v4-italy.damaoooo.com
+  port: 40000
+  password: 2408982813-20251210:bc473a68-a21a-407b-a0d3-35bb204bf26a
+  tls: true
+  udp: true
+  servername: genshin-v4-italy.damaoooo.com
+- name: 090_United_States_Secaucus_BL_054b40ce55
+  type: vless
+  server: wwwww.000000500.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: wwwww.000000500.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+    host: wwwww.000000500.xyz
+    mode: auto
+- name: 091_United_States_Chicago_BL_07bc876bb3
   type: vmess
   server: cf.090227.xyz
   port: 443
@@ -1925,11 +1269,826 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- name: 150_hysteria2_66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com_443_47362a213a
-  type: hysteria2
-  server: 66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com
+- name: 092_United_States_Secaucus_BL_2a00c14d37
+  type: vless
+  server: c.88-02.kdns.fr
   port: 443
-  password: bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: c.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /czTFOTUIUFby5SWG0UxqQZDet5H
+    host: c.88-02.kdns.fr
+    mode: auto
+- name: 093_United_States_Chicago_BL_04d3408ca6
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+- name: 094_hysteria2_2.27.41.111_443_e5af614fb6
+  type: hysteria2
+  server: 2.27.41.111
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
   tls: true
   udp: true
-  servername: 66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com
+  servername: de.alderfield.apruxdomain.xyz
+- name: 095_United_States_Chicago_BL_77b5673d10
+  type: vmess
+  server: cf.877771.xyz
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 096_USA_5_7d540b15c4
+  type: vless
+  server: aaaaaaa.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: aaaaaaa.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 097_Hong_Kong_Central_BL_a523fae083
+  type: hysteria2
+  server: 63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com
+  port: 443
+  password: e3fdbd22-8c17-11ee-ace4-f23c913c8d2b
+  tls: true
+  udp: true
+  servername: 63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com
+- name: 098_US28_e867b71219
+  type: vmess
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 099_120416151_t.me_rjsxrd_0e9b5f197b
+  type: vless
+  server: zzz.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: zzz.55-p1.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 100_Norway_CIDR_t.me_rjsxrd_821087c24e
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: grpc
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+    multi-mode: true
+- name: 101_Anycast-IP_BL_a05008e625
+  type: vless
+  server: 104.17.3.81
+  port: 80
+  uuid: fdd8f4d0-4500-11ef-8227-1577c1651679
+  udp: true
+  network: ws
+  servername: sg-vless-ws.bypass.id
+  client-fingerprint: unsafe
+  ws-opts:
+    headers:
+      Host: sg-vless-ws.bypass.id
+- name: 102_United_States_Secaucus_BL_7fe28a5259
+  type: vless
+  server: ttttt.000000500.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ttttt.000000500.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+    host: ttttt.000000500.xyz
+    mode: auto
+- name: 103_RU_40_VLESS_1173ms_72ce3299ac
+  type: vless
+  server: orbit884.quorven.org
+  port: 443
+  uuid: 97d77144-5d92-41dd-994c-c4a3004fe4f0
+  udp: true
+  network: tcp
+  tls: true
+  servername: orbit884.quorven.org
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1xXhY9uJz_9I2GiTBtwDAGWhC5cQvqTTx8KICtPXhQI
+    short-id: e6ceaacce552a2fc
+    support-x25519mlkem768: true
+- name: 104_vless-2101014389_e2a4caac9f
+  type: vless
+  server: fcfb68g.nl28.nodegate.club
+  port: 443
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  udp: true
+  network: grpc
+  tls: true
+  servername: fcfb68g.nl28.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: _3KAzl_eW7p1PXOdYMulQQvFTcXOv3UK9l3iZjCIlXs
+    short-id: 69168c6957418f5a
+    spider-x: /
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: 8cafe89a2a70
+- name: 105_United_States_Chicago_BL_9f54e184dc
+  type: vmess
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+- name: 106_United_States_St_Louis_Downtown_BL_470ffb6518
+  type: vmess
+  server: 172.64.155.209
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+- name: 107_United_States_Chicago_BL_5ea0f8e0a4
+  type: vmess
+  server: 188.114.97.6
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  skip-cert-verify: true
+  ws-opts:
+    path: /ws?ed
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 108_United_States_Secaucus_BL_78adaf8b3e
+  type: vless
+  server: wwwwwwww.000000500.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: wwwwwwww.000000500.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /BDKFvykLiPDbBzKme3BbUWOxeu2O
+    host: wwwwwwww.000000500.xyz
+    mode: auto
+- name: 109_._._BL_e1b70c471b
+  type: vmess
+  server: 104.21.7.133
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 110_120320065_t.me_rjsxrd_84d11644da
+  type: vless
+  server: s.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: s.55-p1.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 111_DE_60_HY2_639ms_6089ef6a7f
+  type: hysteria2
+  server: 2.27.41.111
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: de.alderfield.apruxdomain.xyz
+- name: 112_United_States_St_Louis_Downtown_BL_ce6567b705
+  type: vmess
+  server: 104.19.250.20
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- name: 113_United_States_Chicago_BL_08f554e79a
+  type: vmess
+  server: 104.21.7.133
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 114_United_States_Secaucus_BL_647b7888ed
+  type: vless
+  server: ppppppppp.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ppppppppp.044444444.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /puYU12DyuzVYKBoomq
+    host: ppppppppp.044444444.xyz
+    mode: auto
+- name: 115_United_States_Chicago_BL_3e2367a3c7
+  type: vmess
+  server: 104.26.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+- name: 116_United_States_Secaucus_BL_75350fe572
+  type: vless
+  server: ccc.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ccc.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /czTFOTUIUFby5SWG0UxqQZDet5H
+    host: ccc.88-02.kdns.fr
+    mode: auto
+- name: 117_120320051_t.me_rjsxrd_76540fc977
+  type: vless
+  server: aaaaaaaa.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: aaaaaaaa.55-p1.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 118_AetrisVPN_f08c6be3ff
+  type: vmess
+  server: 188.114.99.137
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: guanwang.awsno.com
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 119_United_States_Chicago_BL_24af5e277a
+  type: vmess
+  server: 104.21.0.1
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 120_US8_af2b859ea8
+  type: vmess
+  server: 188.114.99.137
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 121_USA_4_078572ffe5
+  type: vless
+  server: qq.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: qq.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 122_43_a883f81920
+  type: vmess
+  server: 188.114.97.6
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 123_Norway_CIDR_t.me_rjsxrd_be2db0065e
+  type: vless
+  server: 176.108.243.97
+  port: 9881
+  uuid: 277dd0f2-2a43-43bd-b5f1-a5c5d44c3124
+  udp: true
+  network: grpc
+  tls: true
+  servername: dl.google.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
+    short-id: aabb
+    support-x25519mlkem768: true
+  grpc-opts:
+    grpc-service-name: grpc-tunnel
+    multi-mode: true
+- name: 124_Germany_Frankfurt_am_Main_BL_71fc0e3459
+  type: hysteria2
+  server: 2.27.41.111
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: de.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+- name: 125_United_States_Orem_BL_2af5a98e10
+  type: hysteria2
+  server: 2.26.6.2
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: pl.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+- name: 126_VL_8771_t.me_rjsxrd_10e10df6d5
+  type: vless
+  server: 104.21.17.239
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: a.55-p1.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+    multi-mode: true
+- name: 127_AetrisVPN_8e8c8bf3ca
+  type: vmess
+  server: 172.66.203.67
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 128_United_States_Chicago_BL_d84814136a
+  type: vmess
+  server: 172.67.152.183
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 129_United_States_Newark_Central_Business_District_BL_16f7b2cca3
+  type: hysteria2
+  server: 48.102.142.245
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: fi-reserv.alderfield.apruxdomain.xyz
+- name: 130_120320058_t.me_rjsxrd_51580f130e
+  type: vless
+  server: a.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: a.55-p1.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 131_United_States_St_Louis_Downtown_BL_e5c232ad7e
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+- name: 132_Germany_CIDR_CDN_t.me_rjsxrd_8be4103986
+  type: vless
+  server: a58n97qm.newdomain.pro
+  port: 443
+  uuid: b432a23a-acff-425c-bf69-70480cd6ed09
+  udp: true
+  network: tcp
+  tls: true
+  servername: noda2.worldfly.io
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: EJHvw5K-FdQG4uUrOhb0rTfdDTXGqQpZmaF7RajRgW8
+    short-id: 24bdc58c105351b9
+    support-x25519mlkem768: true
+- name: 133_VL_2798_t.me_rjsxrd_68e4095c91
+  type: vless
+  server: 6d3546t.us15.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: grpc
+  tls: true
+  servername: 6d3546t.us15.safetunn.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: nbm7rRgzblmF7xJyGKx45V2yvADXgMZhIxxus-P1nS0
+    short-id: b6dc53ec6a889fa6
+    spider-x: /
+    support-x25519mlkem768: true
+- name: 134_Canada_Vancouver_Central_BL_5629b9b1cb
+  type: hysteria2
+  server: 66.154.102.29
+  port: 8444
+  password: Hy2@66.154.102.29#Secure
+  tls: true
+  udp: true
+  servername: www.microsoft.com
+  skip-cert-verify: true
+- name: 135_United_States_Secaucus_BL_29c7c8cf19
+  type: vless
+  server: c.88-02.kdns.fr
+  port: 443
+  uuid: 33275620-4a54-4c21-b7e2-4297f07ee92d
+  udp: true
+  network: xhttp
+  tls: true
+  servername: c.88-02.kdns.fr
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /nD2OP0o6gTVDnxlb
+    host: c.88-02.kdns.fr
+    mode: auto
+- name: 136_United_States_Newark_Central_Business_District_BL_f9dc05d1cb
+  type: hysteria2
+  server: 48.102.142.245
+  port: 443
+  password: 26a4d668-904e-4fe9-874c-66860c593549
+  tls: true
+  udp: true
+  servername: fi-reserv.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+- name: 137_t.me_freekesha21_aefb83c455
+  type: vless
+  server: 16b245t.us15.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: 16b245t.us15.safetunn.shop
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
+    short-id: 3cf39a81d92c6ad4
+    spider-x: /
+    support-x25519mlkem768: true
+- name: 138_120416138_t.me_rjsxrd_095f645766
+  type: vless
+  server: 1.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: 1.55-p1.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 139_United_States_Chicago_BL_0fa71a26bc
+  type: vmess
+  server: cf.090227.xyz
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: ws
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  ws-opts:
+    path: /ws?ed=2048
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 140_United_States_Newark_Central_Business_District_BL_9f0893ef47
+  type: hysteria2
+  server: fi-reserv.alderfield.apruxdomain.xyz
+  port: 443
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  tls: true
+  udp: true
+  servername: fi-reserv.alderfield.apruxdomain.xyz
+  alpn:
+  - h3
+- name: 141_120320059_t.me_rjsxrd_b6ef93275d
+  type: vless
+  server: sssss.55-p1.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: sssss.55-p1.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 142_Finland_Helsinki_BL_7909930c4b
+  type: vless
+  server: r7.pythonmakemigreat.wiki
+  port: 8443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  udp: true
+  network: xhttp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+    short-id: 40a4b9403abe554c
+    support-x25519mlkem768: true
+  xhttp-opts:
+    mode: packet-up
+- name: 143_FI_41_VLESS_1188ms_315e5a7365
+  type: vless
+  server: 16b245t.us15.safetunn.shop
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: 16b245t.us15.safetunn.shop
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: LCOMFxjgoOz3L7FfYyCllOAGFiF1r_I8D_h3DI8LOHc
+    short-id: 3cf39a81d92c6ad4
+    support-x25519mlkem768: true
+- name: 144_United_States_Secaucus_BL_a8b2cb13c9
+  type: vless
+  server: ddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ddd.044444444.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /puYU12DyuzVYKBoomq
+    host: ddd.044444444.xyz
+    mode: auto
+- name: 145_United_States_Secaucus_BL_432104d733
+  type: vless
+  server: dddddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: dddddd.044444444.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /puYU12DyuzVYKBoomq
+    host: dddddd.044444444.xyz
+    mode: auto
+- name: 146_United_States_Secaucus_BL_933cfc2ea9
+  type: vless
+  server: ddddddddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ddddddddd.044444444.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /puYU12DyuzVYKBoomq
+    host: ddddddddd.044444444.xyz
+    mode: auto
+- name: 147_United_States_Secaucus_BL_d64b9d6f96
+  type: vless
+  server: ddddd.044444444.xyz
+  port: 443
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ddddd.044444444.xyz
+  alpn:
+  - h3
+  xhttp-opts:
+    path: /puYU12DyuzVYKBoomq
+    host: ddddd.044444444.xyz
+    mode: auto
+- name: 148_JP_33_VLESS_600ms_d4c7ec31aa
+  type: vless
+  server: 192.238.162.41
+  port: 443
+  uuid: 7858b795-6585-4b85-974b-2130209d16a8
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.hhgaa.cc
+  client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: owQR7S8Ey1NwRJhwYD8qXnbtPPL305CaQTsPsvuaHiE
+    short-id: c5967a84c78d02d3
+    support-x25519mlkem768: true
+- name: 149_USA_2_e5c3db0c12
+  type: vless
+  server: 4.66-02.kdns.fr
+  port: 443
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  udp: true
+  network: grpc
+  tls: true
+  servername: 4.66-02.kdns.fr
+  client-fingerprint: chrome
+  alpn:
+  - h2
+  - http/1.1
+  grpc-opts:
+    grpc-service-name: h7T8PrjRuTRhenY9KLDNo
+- name: 150_vless_a7dc6bg.pl7.nodegate.club_443_52ac3bf3cd
+  type: vless
+  server: a7dc6bg.pl7.nodegate.club
+  port: 443
+  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
+  udp: true
+  network: tcp
+  tls: true
+  servername: a7dc6bg.pl7.nodegate.club
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: e_DBXMJpVp1FfGFvggVtOIrwXmQQQ7s7Hitd5qAah1U
+    short-id: 2e09998233273745
+    support-x25519mlkem768: true
