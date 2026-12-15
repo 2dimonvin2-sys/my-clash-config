@@ -1,74 +1,25 @@
 proxies:
-- name: hysteria2-2149753975
+- name: hysteria2-2162190743
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com%252cjp
+  sni: off%25252cjp
   type: hysteria2
-- name: hysteria2-2156499613
-  password: Qgzr9bt3Mk1I7JBPePZa1Q==
-  port: 16888
-  server: 8.209.253.145
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-- name: hysteria2-2152761534
+- cipher: 2022-blake3-chacha20-poly1305
+  name: shadowsocks-2158066704
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 54.247.223.133
+  type: ss
+  udp: true
+- name: hysteria2-2152213182
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
-  server: 202.146.222.29
+  server: 192.253.229.199
   skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525a8%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525b3
+  sni: vpn-hk-004.fastervpn.world
   type: hysteria2
-- name: hysteria2-2155187500
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- cipher: aes-256-cfb
-  name: shadowsocks-2162060453
-  password: amazonskr05
-  port: 443
-  server: 47.250.112.63
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2162067453
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-us1775.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2162764702
-  password: 1YyhdtUa4ljmhmEr
-  port: 8388
-  server: 45.143.5.227
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2153459421
-  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  port: 443
-  server: 15.237.142.154
-  type: ss
-  udp: true
-- name: hysteria2-2149502289
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: oracle.fuxe-source.top
-  skip-cert-verify: true
-  sni: oracle.fuxe-source.top
-  type: hysteria2
-- cipher: aes-256-cfb
-  name: shadowsocks-2160351808
-  password: amazonskr05
-  port: 443
-  server: 13.231.222.151
-  type: ss
-  udp: true
 - cipher: aes-256-cfb
   name: shadowsocks-2160351809
   password: amazonskr05
@@ -77,144 +28,39 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-cfb
-  name: shadowsocks-2160351811
+  name: shadowsocks-2160351808
   password: amazonskr05
   port: 443
-  server: 3.38.108.70
+  server: 13.231.222.151
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2166749218
+  password: 6yzcGxLalx0T
+  port: 443
+  server: leviko-us2123.shopingggg.ir
   type: ss
   udp: true
 - cipher: aes-256-cfb
-  name: shadowsocks-2160351810
+  name: shadowsocks-2160351807
   password: amazonskr05
   port: 443
-  server: 18.225.77.180
+  server: 3.15.21.206
   type: ss
   udp: true
-- name: hysteria2-2149750070
-  password: fce629d692a7b1ad71a17dae29d8b3c6
-  port: 8443
-  server: 172.87.24.53
+- name: hysteria2-2162168695
+  password: ZdckBHkteo9SFxcbcz7dVPw1
+  port: 34433
+  server: sync.lvregina.top
+  skip-cert-verify: false
+  sni: sync.lvregina.top
+  type: hysteria2
+- name: hysteria2-2155187501
+  password: dongtaiwang.com
+  port: 23456
+  server: 198.247.124.187
   skip-cert-verify: true
   sni: 'off'
-  type: hysteria2
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2164168574
-  password: mXUlAb2kektPns0ThbCPmA
-  port: 1081
-  server: 172.237.73.233
-  type: ss
-  udp: true
-- name: hysteria2-1827145136
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-- name: hysteria2-1828371253
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: 103.115.109.49
-  type: hysteria2
-- name: hysteria2-1853331407
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2�
-  type: hysteria2
-- name: hysteria2-2162838802
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  port: 443
-  server: 209.9.200.119
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-- name: hysteria2-2076273602
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https%25253a
-  type: hysteria2
-- name: hysteria2-1853463906
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.174
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
-  type: hysteria2
-- name: hysteria2-1853341738
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: ''
-  type: hysteria2
-- name: hysteria2-2074641984
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%259f%25c2%2587%25c2%25a8%25c3%25b0%25c2%259f%25c2%2587%25c2%25b3
-  type: hysteria2
-- name: hysteria2-1832881284
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
-  skip-cert-verify: true
-  sni: google.com
-  type: hysteria2
-- name: hysteria2-1856442521
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.174
-  skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- name: hysteria2-1828373437
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-tw-002.fastervpn.world
-  skip-cert-verify: true
-  sni: css.rbxcdn.com
-  type: hysteria2
-- name: hysteria2-1828371657
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: 202.146.222.89
-  type: hysteria2
-- name: hysteria2-2164172072
-  password: 111ec505-576c-4693-b31d-d46c51419e4a
-  port: 27086
-  server: 42.200.173.250
-  skip-cert-verify: true
-  sni: www.78778m.cn
-  type: hysteria2
-- name: hysteria2-1882963126
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2ð¨ð³
-  type: hysteria2
-- name: hysteria2-2074134151
-  password: maintell
-  port: 2053
-  server: 152.70.237.123
-  skip-cert-verify: true
-  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
-  type: hysteria2
-- name: hysteria2-1924749515
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
-  sni: ''
   type: hysteria2
 - cipher: aes-256-cfb
   name: shadowsocks-2160351812
@@ -223,54 +69,19 @@ proxies:
   server: 13.114.133.3
   type: ss
   udp: true
-- cipher: aes-128-gcm
-  name: shadowsocks-1827146667
-  password: shadowsocks
-  port: 443
-  server: 173.244.56.9
-  type: ss
-  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2158066704
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  name: shadowsocks-2165991470
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
   port: 443
-  server: 54.247.223.133
+  server: 13.39.158.181
   type: ss
   udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2158697196
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 3.79.231.35
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1827146367
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 8080
-  server: 82.38.31.39
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2165013707
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 3.71.77.186
-  type: ss
-  udp: true
-- name: hysteria2-2063831135
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+- name: hysteria2-2169202648
+  password: oracle_hy2_pass_2026
   port: 8443
-  server: 8.211.175.236
+  server: 129.225.181.46
   skip-cert-verify: true
-  sni: 'off'
-  type: hysteria2
-- name: hysteria2-1832880229
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https://t.me/wangcai2üá®üá≥
+  sni: 129.225.181.46,jp
   type: hysteria2
 - name: hysteria2-2163650209
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
@@ -279,19 +90,145 @@ proxies:
   skip-cert-verify: true
   sni: https%3a%2f%2ft.me%2fwangcai2%c3%b4%c3%b8%cf%89%c3%b4%c3%b8%cf%89%c3%b4%c3%b8%cf%89%c3%b4%c3%b8%cf%89
   type: hysteria2
-- name: hysteria2-2074642003
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2166347256
+  password: SWBJ2eOCrLJkAAA
+  port: 443
+  server: leviko-de8864.shopingggg.ir
+  type: ss
+  udp: true
+- name: hysteria2-2076600409
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: hysteria2-2074134151
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: bing.comsocks5%3a%2f%2f152.70.237.238%3a3128
+  type: hysteria2
+- name: hysteria2-2063831133
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: hysteria2-1853331439
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https://t.me/wangcai2ⁿß
+  type: hysteria2
+- name: hysteria2-1882963126
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https://t.me/wangcai2ð¨ð³
+  type: hysteria2
+- name: hysteria2-1856442521
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.174
   skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fwangcai2
+  sni: 'off'
   type: hysteria2
-- name: hysteria2-1828374520
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  port: 50160
-  server: 152.67.200.82
+- name: hysteria2-1828371224
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.89
   skip-cert-verify: true
-  sni: css.rbxcdn.com
+  sni: https%3a%2f%2ft.me%2fclashv8%f0%9f%87%a8%f0%9f%87%b3
+  type: hysteria2
+- name: hysteria2-2169104339
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%2525252cjp
+  type: hysteria2
+- name: hysteria2-1828371253
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: 103.115.109.49
+  type: hysteria2
+- name: hysteria2-2149750070
+  password: fce629d692a7b1ad71a17dae29d8b3c6
+  port: 8443
+  server: 172.87.24.53
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: hysteria2-2062910528
+  password: fce629d692a7b1ad71a17dae29d8b3c6
+  port: 8443
+  server: 172.87.24.53
+  skip-cert-verify: true
+  sni: hy2k2p.local
+  type: hysteria2
+- name: hysteria2-2076273602
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%25253a
+  type: hysteria2
+- name: hysteria2-1923902591
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https://t.me/wangcai2ôøωôøωôøωôøω
+  type: hysteria2
+- name: hysteria2-2074642014
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af%d2%b9%d2%af
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2169310221
+  password: d4cf1c56-4852-4b27-8592-ff5e28056d14
+  port: 2096
+  server: 85.121.245.164
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-1959021485
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 137.184.89.151
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-2161887698
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: leviko-nl1514.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-1827146533
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.210
+  type: ss
+  udp: true
+- name: hysteria2-1853487432
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: 8.211.175.236
   type: hysteria2
 - name: hysteria2-1828529012
   password: 1671a252e2a97dc2bda4e515475931da
@@ -300,55 +237,6 @@ proxies:
   skip-cert-verify: true
   sni: 'off'
   type: hysteria2
-- name: hysteria2-1827145601
-  password: f87376e17da040ed04c9665ce8972930
-  port: 50160
-  server: 138.2.73.238
-  skip-cert-verify: true
-  sni: 138.2.73.238
-  type: hysteria2
-- name: hysteria2-1853331565
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%9f%c2%87%c2%a8%c3%b0%c2%9f%c2%87%c2%b3
-  type: hysteria2
-- name: hysteria2-1853331608
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: google.com
-  type: hysteria2
-- name: hysteria2-2074641995
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%5cx9f%5cx87%c2%a8%c3%b0%5cx9f%5cx87%c2%b3
-  type: hysteria2
-- name: hysteria2-2164172074
-  password: 0b2e2d05-9ecb-4229-8f96-534bbf9d06bb
-  port: 22469
-  server: 42.200.173.250
-  skip-cert-verify: true
-  sni: www.78778m.cn
-  type: hysteria2
-- name: hysteria2-2074641992
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%c3%bc%c3%a1%c2%ae%c3%bc%c3%a1
-  type: hysteria2
-- name: hysteria2-1853488298
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.174
-  skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2
-  type: hysteria2
 - name: hysteria2-2074641989
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
@@ -356,136 +244,248 @@ proxies:
   skip-cert-verify: true
   sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1%25ef%25a3%25bf%25c3%25bc%25c3%25a1
   type: hysteria2
-- name: hysteria2-1828371723
+- name: hysteria2-2165415944
+  password: ZdckBHkteo9SFxcbcz7dVPw1
+  port: 34433
+  server: sync.lvregina.top
+  skip-cert-verify: false
+  sni: ''
+  type: hysteria2
+- name: hysteria2-2165241444
+  password: FuxeHy2_2026Pass
+  port: 443
+  server: oracle.fuxe-source.top
+  skip-cert-verify: false
+  sni: ''
+  type: hysteria2
+- name: hysteria2-2074190234
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
+  skip-cert-verify: true
+  sni: 179.254.94.184
+  type: hysteria2
+- name: hysteria2-2063831135
+  password: u63SxILNwtrQZ7Y1ZrFaZfsA
+  port: 8443
+  server: 8.211.175.236
+  skip-cert-verify: true
+  sni: 'off'
+  type: hysteria2
+- name: hysteria2-1828372700
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 103.115.109.49
   skip-cert-verify: true
-  sni: https://t.me/wangcai2🇨🇳
+  sni: 'https:'
   type: hysteria2
-- name: hysteria2-1910185368
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: promo.betust.net
-  skip-cert-verify: false
-  sni: ''
-  type: hysteria2
-- name: hysteria2-2156499610
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.38
+- name: hysteria2-2073302088
+  password: 0b396097d052915ef304b40d2bda6a2d
+  port: 8443
+  server: 179.254.94.184
   skip-cert-verify: true
   sni: ''
   type: hysteria2
-- cipher: aes-128-gcm
-  name: shadowsocks-2014181277
-  password: Bwlqh7GcFB
-  port: 53758
-  server: jpa.123069.xyz
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-1959050527
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.88.107.74
+  name: shadowsocks-2072887561
+  password: '123456'
+  port: 5555
+  server: 8.216.8.176
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: shadowsocks-1827147315
+  name: shadowsocks-1827963019
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
-  server: 68.183.227.4
+  server: 128.199.172.224
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: shadowsocks-1870576350
+  name: shadowsocks-1870576189
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
-  server: 128.1.186.132
+  server: 68.183.235.240
   type: ss
   udp: true
 - cipher: rc4-md5
-  name: shadowsocks-1827969041
+  name: shadowsocks-1827963676
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
-  server: 23.251.121.242
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959047522
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.143.66.146
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1958949310
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.129
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959047521
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.18
+  server: 107.155.57.51
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2074020386
-  password: G5p6ww4o67HB
-  port: 443
-  server: 108.181.9.202
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959020488
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.121.43.225
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1959020487
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.72
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1827146202
-  password: oZIoA69Q8yhcQV8ka3Pa3A
+  name: shadowsocks-2161632971
+  password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
-  server: 82.38.31.46
+  server: leviko-nl2443.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: 2022-blake3-aes-256-gcm
+  name: shadowsocks-2168906907
+  password: yhutugmb7QVs2Q21vak+DNblWKqxqLVo8T6414ZiiSE=:CnO6uvEL/Z7oMo1rnBE26TAPHx8sNgWq6rROeHYoQsA=
+  port: 52731
+  server: 139.162.132.4
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: shadowsocks-1827146277
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 193.29.139.235
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-1875023009
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.27
+  name: shadowsocks-2169036140
+  password: a636a030-7049-4352-8a42-ff58e2cf3010
+  port: 2096
+  server: 85.121.245.164
   type: ss
   udp: true
 - cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2165013708
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  name: shadowsocks-2165991463
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   port: 443
-  server: 18.130.200.167
+  server: 34.243.251.175
   type: ss
   udp: true
-- name: hysteria2-1853331557
+- cipher: aes-256-gcm
+  name: shadowsocks-2168064483
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-fr1451.shopingggg.ir
+  type: ss
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1870576149
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 98.98.79.198
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2166431980
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: leviko-ch3835.shopingggg.ir
+  type: ss
+  udp: true
+- name: hysteria2-2144887818
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: off%252cjp
+  type: hysteria2
+- name: hysteria2-1827534209
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https://t.me/oneclickvpnkeys
+  type: hysteria2
+- name: hysteria2-1828372303
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
+  type: hysteria2
+- name: hysteria2-1828529345
+  password: maintell
+  port: 2053
+  server: 152.70.237.123
+  skip-cert-verify: true
+  sni: 152.70.237.123
+  type: hysteria2
+- name: hysteria2-1853488242
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 132.226.226.189
+  type: hysteria2
+- name: hysteria2-2116088134
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: vpn-hk-004.fastervpn.world
+  type: hysteria2
+- name: hysteria2-1856442510
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   port: 443
   server: 202.146.222.29
   skip-cert-verify: true
-  sni: https%3a%2f%2ft.me%2fwangcai2%d1%80%d2%b9%d2%af
+  sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+  type: hysteria2
+- name: hysteria2-1828372812
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: vpn-tw-002.fastervpn.world
+  skip-cert-verify: true
+  sni: speedtest.tinkoff.ru
+  type: hysteria2
+- name: hysteria2-2074642001
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525ef%2525a3%2525bf%2525c3%2525bc%2525c3%2525a1
+  type: hysteria2
+- name: hysteria2-2074642017
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%c3%b0%c2%a8%c3%b0%c2%b3
+  type: hysteria2
+- name: hysteria2-1853331593
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%a3%bf%c3%bc%c3%a1
+  type: hysteria2
+- name: hysteria2-1828371507
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: https://t.me/oneclickvpnkeys
+  type: hysteria2
+- name: hysteria2-2074642029
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.174
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
+  type: hysteria2
+- name: hysteria2-1991166023
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25ef%25a3%25bf%25c3%25bc%25c3%25a1
+  type: hysteria2
+- name: hysteria2-2074642031
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%3a%2f%2ft.me%2fwangcai2%ef%bf%bd
+  type: hysteria2
+- name: hysteria2-2152761534
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525a8%2525c3%2525b0%25255cx9f%25255cx87%2525c2%2525b3
+  type: hysteria2
+- name: hysteria2-1871753077
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.89
+  skip-cert-verify: true
+  sni: ''
+  type: hysteria2
+- name: hysteria2-2071711490
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  skip-cert-verify: true
+  sni: ''
   type: hysteria2
