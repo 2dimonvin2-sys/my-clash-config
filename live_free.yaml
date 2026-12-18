@@ -1,38 +1,10 @@
 proxies:
-- name: hysteria2-2169428474
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: off,jp,jp
-  type: hysteria2
-- name: hysteria2-2170288671
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: off%2cjp
-  type: hysteria2
-- name: hysteria2-2149753975
+- name: hysteria2-2169202648
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: bing.com%252cjp
-  type: hysteria2
-- name: hysteria2-2178810326
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: off%2cjp%2cjp
-  type: hysteria2
-- name: hysteria2-2169103704
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: bing.com%2cjp
+  sni: 129.225.181.46,jp
   type: hysteria2
 - name: hysteria2-2162190747
   password: oracle_hy2_pass_2026
@@ -41,12 +13,19 @@ proxies:
   skip-cert-verify: true
   sni: bing.com%25252cjp
   type: hysteria2
-- name: hysteria2-2169104339
+- name: hysteria2-2149753975
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
-  sni: off%2525252cjp
+  sni: bing.com%252cjp
+  type: hysteria2
+- name: hysteria2-2170890825
+  password: oracle_hy2_pass_2026
+  port: 8443
+  server: 129.225.181.46
+  skip-cert-verify: true
+  sni: bing.com%2525252cjp
   type: hysteria2
 - name: hysteria2-2170289338
   password: oracle_hy2_pass_2026
@@ -55,47 +34,12 @@ proxies:
   skip-cert-verify: true
   sni: 129.225.181.46%2cjp
   type: hysteria2
-- name: hysteria2-2171505925
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com,jp,jp
-  type: hysteria2
-- name: hysteria2-2169428472
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  port: 8443
-  server: 8.211.175.236
-  skip-cert-verify: true
-  sni: bing.com,jp,jp
-  type: hysteria2
-- name: hysteria2-2169202648
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: 129.225.181.46,jp
-  type: hysteria2
 - name: hysteria2-2171505926
   password: oracle_hy2_pass_2026
   port: 8443
   server: 129.225.181.46
   skip-cert-verify: true
   sni: off,jp,jp
-  type: hysteria2
-- name: hysteria2-2170929266
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.89
-  skip-cert-verify: true
-  sni: https%253a%252f%252ft.me%252fclashv8
-  type: hysteria2
-- name: hysteria2-2169103705
-  password: 1671a252e2a97dc2bda4e515475931da
-  port: 50160
-  server: 132.226.226.189
-  skip-cert-verify: true
-  sni: 132.226.226.189%2ckr
   type: hysteria2
 - name: hysteria2-2169103694
   password: 1671a252e2a97dc2bda4e515475931da
@@ -104,34 +48,6 @@ proxies:
   skip-cert-verify: true
   sni: www.bing.com%2ckr
   type: hysteria2
-- name: hysteria2-2170289341
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: off%252525252cjp
-  type: hysteria2
-- name: hysteria2-2175266119
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: off,tw
-  type: hysteria2
-- name: hysteria2-2170929269
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.29
-  skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525e2%252581%2525bf%2525c3%25259f%2525c2%2525ab%2525e2%252581%2525bf%2525c3%25259f
-  type: hysteria2
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909785
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 136.176.200.18
-  type: ss
-  udp: true
 - cipher: aes-256-gcm
   name: shadowsocks-2169787297
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -140,10 +56,17 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2170321900
+  name: shadowsocks-2178648967
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 163.8.44.9
+  server: 163.8.44.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909785
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 136.176.200.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -175,199 +98,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2174909742
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 155.117.215.18
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179486689
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.89.173.226
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909813
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.126.194.27
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175334237
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.89.173.210
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909803
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.58
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179486773
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.53.42
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252728
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.86.50.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179486749
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 149.102.225.244
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179486753
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 185.242.5.50
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2178648830
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.111
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2178649243
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 45.89.173.234
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175707966
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.173.6.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179486824
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.83.113.52
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2178649293
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.106
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252706
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.61.61
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252789
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 216.106.178.242
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179487662
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.251.60.30
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2178649248
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.173.217.113
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179946337
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 208.110.83.234
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: shadowsocks-2173237789
-  password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
-  port: 50356
-  server: 129.146.73.150
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2169787311
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 92.113.194.9
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174437903
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 23.154.136.86
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252753
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.38.114
-  type: ss
-  udp: true
-- name: hysteria2-2178810328
-  password: oracle_hy2_pass_2026
-  port: 8443
-  server: 129.225.181.46
-  skip-cert-verify: true
-  sni: bing.com%2cjp%2cjp
-  type: hysteria2
-- name: hysteria2-2178793855
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 103.115.109.49
-  skip-cert-verify: true
-  sni: https%25253a%25252f%25252ft.me%25252fwangcai2
-  type: hysteria2
-- cipher: aes-256-gcm
   name: shadowsocks-2169848524
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 141.164.34.105
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909739
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 155.117.215.9
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: shadowsocks-2170934352
-  password: 4b6bc6ca5a8dc860
-  port: 18888
-  server: 43.160.157.206
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -378,45 +112,38 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2170448619
+  name: shadowsocks-2175252771
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.44.9
+  server: 158.247.233.85
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2174909790
+  name: shadowsocks-2179486689
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 158.173.142.9
+  server: 45.89.173.226
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2178649246
+  name: shadowsocks-2174909760
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 176.126.194.36
+  server: 82.102.30.34
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2178649331
+  name: shadowsocks-2174909813
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.102.31.194
+  server: 176.126.194.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2178648990
+  name: shadowsocks-2174909769
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 37.120.147.10
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2178548167
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.110.53.18
+  server: 158.173.4.209
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -427,17 +154,276 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2175252817
+  name: shadowsocks-2169848534
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 176.126.192.18
+  server: 158.173.18.209
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2178649154
+  name: shadowsocks-2175252728
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 82.102.31.122
+  server: 45.86.50.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2181825017
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.110.53.2
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2182187940
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.49.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909803
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.58
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649026
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.63
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2170321884
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.150.221.193
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909838
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.150.248.116
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909867
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.152.155.208
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649293
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.128.66.106
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178648972
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.54
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2179487661
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 162.251.61.218
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909798
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.106.178.224
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178648826
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.33.9
+  type: ss
+  udp: true
+- name: hysteria2-2152788660
+  password: Qgzr9bt3Mk1I7JBPePZa1Q==
+  port: 16888
+  server: 8.209.253.145
+  skip-cert-verify: true
+  sni: 8.209.253.145
+  type: hysteria2
+- name: hysteria2-2178793855
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 103.115.109.49
+  skip-cert-verify: true
+  sni: https%25253a%25252f%25252ft.me%25252fwangcai2
+  type: hysteria2
+- name: hysteria2-2169103705
+  password: 1671a252e2a97dc2bda4e515475931da
+  port: 50160
+  server: 132.226.226.189
+  skip-cert-verify: true
+  sni: 132.226.226.189%2ckr
+  type: hysteria2
+- name: hysteria2-2170929268
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252591%252525d1%25252580%252525d2%252525b9%252525d2%252525af%252525d1%25252596
+  type: hysteria2
+- name: hysteria2-2163650205
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25bc%25c3%25a1
+  type: hysteria2
+- name: hysteria2-2170929242
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  port: 443
+  server: 202.146.222.29
+  skip-cert-verify: true
+  sni: https%253a%252f%252ft.me%252fwangcai2%25c3%25b0%25c2%25a8%25c3%25b0%25c2%25b3
+  type: hysteria2
+- name: hysteria2-2174420524
+  password: dca14e9f-0501-4b65-b740-b801c09fd80c
+  port: 16435
+  server: zaobasg.890718.xyz
+  skip-cert-verify: true
+  sni: zaobasg.890718.xyz%2csg
+  type: hysteria2
+- cipher: aes-256-gcm
+  name: shadowsocks-2170321900
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 163.8.44.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909742
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 155.117.215.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2175252705
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 164.37.216.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909790
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2179486725
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.102.30.62
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2175334237
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.89.173.210
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649032
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.242.5.122
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649243
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.89.173.234
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649302
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.102.31.178
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2182187236
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.18.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649054
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.142.84
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649246
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.126.194.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178548167
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.110.53.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2177314660
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.86.49.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178648990
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 37.120.147.10
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178648830
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.111
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2170321890
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.3.33
+  type: ss
+  udp: true
+- cipher: 2022-blake3-chacha20-poly1305
+  name: shadowsocks-2173237789
+  password: d5GvsVFuKl5uxVOEvXxgerOWX5onj0IZM3RI2i4l/hc=
+  port: 50356
+  server: 129.146.73.150
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -448,38 +434,10 @@ proxies:
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: shadowsocks-2174909754
+  name: shadowsocks-2175252817
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 169.197.142.38
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2175252771
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 158.247.233.85
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179487678
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 162.251.60.11
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2174909881
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.68.134.139
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2179486700
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.128.66.63
+  server: 176.126.192.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
@@ -487,5 +445,47 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.116.172.18
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909754
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.142.38
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2181825009
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.72
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2179486670
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.129.133.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2175707966
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.6.9
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2174909833
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.150.248.187
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2178649052
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 173.232.182.45
   type: ss
   udp: true
